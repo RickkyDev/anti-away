@@ -1,0 +1,10 @@
+[project]
+name = "Anti-Away"
+version = "1.0.0"
+dependencies = [
+    "pystray",
+    "pillow",
+    "pynput",
+    "pyautogui",
+    "plyer"
+]
